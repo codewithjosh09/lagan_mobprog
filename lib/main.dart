@@ -1,9 +1,10 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lagan_mobprog/screens/home_screen.dart';
 import 'package:lagan_mobprog/screens/newsfeed_screen.dart';
+import 'package:lagan_mobprog/screens/sign_in/sign_in_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'screens/notification_screen.dart';
+import 'screens/notification/notification_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -22,12 +23,13 @@ class MainApp extends StatelessWidget {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
           title: "Facebook Replication",
-          initialRoute: "/home",
+          initialRoute: "/login",
           routes: {
             "/home": (context) => const HomeScreen(),
-            "/newsfeed": (context) => const NewsfeedScreen(),
+            "/detail": (context) => const NewsfeedScreen(),
+            '/login': (context) => const SignInScreen(),
             // add route for notification screen
-            "/notifications": (context) => const NotificationScreen(),
+            // "/notifications": (context) => const NotificationScreen(),
           },
         );
       },

@@ -1,6 +1,6 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lagan_mobprog/constant.dart';
-import 'package:lagan_mobprog/widget/custom_text.dart';
+import 'package:lagan_mobprog/widget/custom_text/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../screens/detail_screen.dart';

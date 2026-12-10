@@ -2,7 +2,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lagan_mobprog/constant.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../widget/custom_text.dart';
+import '../widget/custom_text/custom_text.dart';
 
 // ignore: must_be_immutable
 class DetailScreen extends StatefulWidget {

@@ -1,8 +1,8 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lagan_mobprog/constant.dart';
-import 'package:lagan_mobprog/widget/custom_button.dart';
+import 'package:lagan_mobprog/widget/custom_buttons/custom_button.dart';
 import 'package:lagan_mobprog/widget/custom_info.dart';
-import 'package:lagan_mobprog/widget/custom_text.dart';
+import 'package:lagan_mobprog/widget/custom_text/custom_text.dart';
 import 'package:lagan_mobprog/widget/post_card.dart';
 import 'package:material_ui/material_ui.dart';
 
