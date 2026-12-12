@@ -105,7 +105,7 @@ class _SignInScreenState extends State<SignInScreen> {
                       SizedBox(width: ScreenUtil().setWidth(10)),
                       GestureDetector(
                         onTap: () {
-                          Navigator.popAndPushNamed(context, '/register');
+                          Navigator.popAndPushNamed(context, '/sign_up');
                         },
                         child: Text(
                           'Register Here',
